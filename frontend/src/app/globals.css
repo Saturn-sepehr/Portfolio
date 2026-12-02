@@ -1,7 +1,13 @@
 @import "tailwindcss";
 
 
+@custom-variant dark (&:where([data-mode=dark], [data-mode=dark] *));
+@custom-variant red (&:where([data-theme=red], [data-theme=red] *));
+@custom-variant amber (&:where([data-theme=amber], [data-theme=amber] *));
 
+@custom-variant emerald (&:where([data-theme=emerald], [data-theme=emerald] *));
+@custom-variant cyan (&:where([data-theme=cyan], [data-theme=cyan] *));
+@custom-variant purple (&:where([data-theme=purple], [data-theme=purple] *));
 
 .crt-overlay {
   background:

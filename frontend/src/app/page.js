@@ -1,9 +1,12 @@
+import Display from "@/Components/Display";
+
 
 
 export default function Home() {
   return (
-    <div className="p-10 h-screen">
- 
-    </div>
+   
+    <div>test</div>
+     
+  
   );
 }
