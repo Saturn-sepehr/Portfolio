@@ -1,3 +1,4 @@
+"use client"
 import React from 'react'
 
 export function Box({children , className}) {
@@ -64,10 +65,20 @@ export function Note({children , className}) {
 
 export function TextBtn({children , className , fn}) {
   return (
-    <div onClick={fn} className={`${className} font-mono text-sm 
+    <div onClick={fn} className={`${className} select-none cursor-pointer font-mono text-sm 
     hover:bg-neutral-200 hover:text-neutral-900 red:hover:bg-red-200 red:hover:text-red-700 amber:hover:bg-amber-200 amber:hover:text-amber-700 emerald:hover:bg-emerald-200 emerald:hover:text-emerald-700 cyan:hover:bg-cyan-200 cyan:hover:text-cyan-700 purple:hover:bg-purple-300 purple:hover:text-purple-700
     
     `}>
+        {children}
+    </div>
+  )
+}
+export function BoxBtn({children , className , fn}) {
+  return (
+    <div onClick={fn} className= {`${className}
+     hover:bg-neutral-200 hover:text-neutral-900 red:hover:bg-red-200 red:hover:text-red-700 amber:hover:bg-amber-200 amber:hover:text-amber-700 emerald:hover:bg-emerald-200 emerald:hover:text-emerald-700 cyan:hover:bg-cyan-200 cyan:hover:text-cyan-700 purple:hover:bg-purple-300 purple:hover:text-purple-700
+    
+    p-2 select-none cursor-pointer border-y border-x-4 border-neutral-400 red:border-red-400 amber:border-amber-400 emerald:border-emerald-400 cyan:border-cyan-400 purple:border-purple-400`} >
         {children}
     </div>
   )

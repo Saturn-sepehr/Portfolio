@@ -4,12 +4,13 @@ import Link from 'next/link'
 import packageJson from "../../../package.json";
 
 const version = packageJson.version;
+const name = packageJson.username;
 export default function Header() {
   return (
     
             <FilledBox className="curtain-horizontal flex justify-between items-center absolute w-full">
         <div>
-        <Note>sepehr@keihani:~$</Note>
+        <Note>{name}@keihani:~$</Note>
         <Note className="hidden md:block">~/Portfolio OS {version} /// [FREE EDITION]</Note>
         </div>
         <div className='flex items-center'>

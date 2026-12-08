@@ -6,6 +6,8 @@ import NavBar from "@/Components/NavBar";
 
 import AnimToggle from "@/Components/AnimToggle";
 import Display from "@/Components/Display";
+import HamburgerToggle from "@/Components/HamburgerToggle";
+import Boot from "@/Components/Boot";
 
 
 
@@ -34,8 +36,9 @@ export default function RootLayout({ children }) {
         </div>
          <ThemeToggle></ThemeToggle>
          <AnimToggle></AnimToggle>
-  
+          <HamburgerToggle></HamburgerToggle>
          <AnimManager></AnimManager>
+         <Boot></Boot>
         </body>
     </html>
   );
