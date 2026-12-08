@@ -20,22 +20,29 @@ customAnims.push({
 })
 export default function MobileNav({onClose}) {
     const pathname = usePathname()
+
     const categories = [
-        {title : "Introduction" , items : [
-            {title : "placeholder1" , link : "/placeholder1"},
-            {title : "placeholder2" ,  link : "/placeholder2"},
-            {title : "placeholder3" , link : "/placeholder3"},
+        {title : "About" , items : [
+            {title : "About me" , link : "/about"},
+            {title : "Resume" ,  link : "/resume"},
+  
         ]},
-                {title : "Introduction2" , items : [
-            {title : "placeholder4" , link : "/placeholder4"},
-            {title : "placeholder5" , link : "/placeholder5"},
-            {title : "placeholder6" , link : "/placeholder6"},
+                {title : "Web" , items : [
+            {title : "Frontend" , link : "/frontend"},
+            {title : "Full stack" , link : "/fullstack"},
+
         ]},
-                {title : "Introduction3" , items : [
-            {title : "placeholder7" , link : "/placeholder7"},
-            {title : "placeholder8" , link : "/placeholder8"},
-            {title : "placeholder9" , link : "/placeholder9"},
+                        {title : "Art" , items : [
+            {title : "Digital drawings" , link : "/drawings"},
+            {title : "Vector illustrations" , link : "/vectors"},
+
         ]},
+                                {title : "Contact" , items : [
+            {title : "Contact forum" , link : "/contact"},
+     
+
+        ]},
+
     ]
   return (
     

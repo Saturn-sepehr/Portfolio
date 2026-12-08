@@ -8,7 +8,7 @@ export default function NavBar() {
     const pathname = usePathname()
     const categories = [
         {title : "About" , items : [
-            {title : "About me" , link : "/pages/about"},
+            {title : "About me" , link : "/about"},
             {title : "Resume" ,  link : "/resume"},
   
         ]},
