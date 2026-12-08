@@ -11,8 +11,8 @@ export default function Display({ children }) {
   const isDrawSvg = pathname?.startsWith('/documentation/draw-svg')
 
   return (
-    <div className='flex h-full w-full rounded-3xl overflow-hidden border-4 bg-zinc-900 border-stone-700 dark:border-stone-500 transition-colors'>
-    <div className='relative h-full w-full preserve curtain-horizontal  p-2'>
+    <div className='flex h-full w-full rounded-3xl overflow-hidden border-4 bg-zinc-900 border-l-stone-700 border-r-stone-400 border-t-stone-700 border-b-stone-400 dark:border-b-stone-500 dark:border-r-stone-500 dark:border-l-stone-800 dark:border-t-stone-800 transition-colors'>
+    <div className='relative h-full w-full   p-2'>
       {}
   
         {/* tube backdrop - disabled on /draw-svg to avoid paint storm with drawSVG */}
@@ -26,7 +26,8 @@ export default function Display({ children }) {
      
       {/* scrolling content - intentionally NO filter here: it would become a
           containing block and break ScrollTrigger's fixed-position pinning */}
-      <div className='relative font-mono text-neutral-200 red:text-red-200 amber:text-amber-200 emerald:text-emerald-200 cyan:text-cyan-200 purple:text-purple-300'>{children}</div>
+      <div className='relative h-full font-mono text-neutral-200 red:text-red-200 amber:text-amber-200 emerald:text-emerald-200 cyan:text-cyan-200 purple:text-purple-300
+       selection:bg-neutral-200 selection:text-neutral-900 red:selection:bg-red-200 red:selection:text-red-700 amber:selection:bg-amber-200 amber:selection:text-amber-700 emerald:selection:bg-emerald-200 emerald:selection:text-emerald-700 cyan:selection:bg-cyan-200 cyan:selection:text-cyan-700 purple:selection:bg-purple-300 purple:selection:text-purple-700'>{children}</div>
       {/* scanlines + dither + flicker sit above everything */}
 
         <>
