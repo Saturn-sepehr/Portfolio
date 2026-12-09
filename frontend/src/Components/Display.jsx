@@ -11,7 +11,7 @@ export default function Display({ children }) {
   const isDrawSvg = pathname?.startsWith('/documentation/draw-svg')
 
   return (
-    <div className='flex h-full w-full rounded-3xl overflow-hidden border-4 bg-zinc-900 border-l-stone-700 border-r-stone-400 border-t-stone-700 border-b-stone-400 dark:border-b-stone-500 dark:border-r-stone-500 dark:border-l-stone-800 dark:border-t-stone-800 transition-colors'>
+    <div className='flex h-full w-full -translate-y-3 md:translate-y-0 rounded-3xl overflow-hidden border-4 bg-zinc-900 border-l-stone-700 border-r-stone-400 border-t-stone-700 border-b-stone-400 dark:border-b-stone-500 dark:border-r-stone-500 dark:border-l-stone-800 dark:border-t-stone-800 transition-colors'>
     <div className='relative h-full w-full   p-2'>
       {}
   

@@ -6,6 +6,7 @@ import NavBar from "@/Components/NavBar";
 import AnimToggle from "@/Components/AnimToggle";
 import Display from "@/Components/Display";
 import HamburgerToggle from "@/Components/HamburgerToggle";
+import Settings from "@/Components/Settings";
 import Boot from "@/Components/Boot";
 
 export default function SiteLayout({ children , HasBoot = false}) {
@@ -22,6 +23,7 @@ export default function SiteLayout({ children , HasBoot = false}) {
       <ThemeToggle></ThemeToggle>
       <AnimToggle></AnimToggle>
       <HamburgerToggle></HamburgerToggle>
+      <Settings></Settings>
       <AnimManager></AnimManager>
       {HasBoot && <Boot></Boot>}
     </>

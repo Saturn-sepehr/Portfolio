@@ -2,12 +2,11 @@
 import React, { useEffect, useState } from 'react'
 import MobileNav from './MobileNav'
 import { usePathname } from 'next/navigation';
+import { playSound } from '@/lib/sound';
+import { MenuIcon } from 'lucide-react';
 
 const playCassette = () => {
-  const a = new Audio("/casette.wav");
-  a.volume = 0.2;
-  a.play().catch(e => console.log("audio error:", e));
-  window._cassette = a; // keep it alive
+  window._cassette = playSound("/casette.wav"); // keep it alive
 };
 export default function HamburgerToggle() {
     const [Menu , showMenu] = useState(false)
@@ -21,13 +20,12 @@ export default function HamburgerToggle() {
     
       <div onClick={() => {
   showMenu(true);
-  const audio = new Audio("/casette.wav");
-  audio.volume = 0.2;
-  audio.play();
-}} className='fixed h-5 w-5 block lg:hidden rounded-full bottom-1 right-19 md:right-28 md:bottom-2 md:h-8 md:w-8 bg-stone-500 dark:bg-stone-700 border border-stone-900 shadow-[0px_0px_2px_1px] shadow-stone-900 dark:border-emerald-500 dark:shadow-[0px_0px_10px_1px] dark:shadow-emerald-300  click-gc-tween-[y:5] ease-none time-0.2' />
-      {Menu && <MobileNav onClose={() => {showMenu(false);   const audio = new Audio("/casette.wav");
-  audio.volume = 0.2;
-  audio.play();}}></MobileNav>}
+  playSound("/casette.wav");
+}} className='fixed h-7 w-7 flex justify-center items-center p-1 md:p-0 lg:hidden rounded-full bottom-1 right-25 md:right-35 md:bottom-2 md:h-10 md:w-10 bg-stone-500 dark:bg-stone-700 border  border-neutral-400  shadow-[0px_0px_10px_1px]  shadow-neutral-300  red:border-red-400  red:shadow-red-300  amber:border-amber-400  amber:shadow-amber-300  emerald:border-emerald-400  emerald:shadow-emerald-300  cyan:border-cyan-400  cyan:shadow-cyan-300  purple:border-purple-400  purple:shadow-purple-300 text-neutral-200 red:text-red-200 amber:text-amber-200 emerald:text-emerald-200 cyan:text-cyan-200 purple:text-purple-300  click-gc-tween-[y:5] ease-none time-0.2' >
+  <MenuIcon></MenuIcon>
+</div>
+      
+      {Menu && <MobileNav onClose={() => {showMenu(false); playSound("/casette.wav");}}></MobileNav>}
     </>
   )
 }

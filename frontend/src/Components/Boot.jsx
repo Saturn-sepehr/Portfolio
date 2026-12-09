@@ -8,6 +8,7 @@ import AnimToggle from "@/Components/AnimToggle";
 import Display from "@/Components/Display";
 import HamburgerToggle from "@/Components/HamburgerToggle";
 import packageJson from "../../package.json";
+import Settings from "./Settings";
 
 const version = packageJson.version;
 
@@ -125,6 +126,7 @@ sepehr@keihani:~$ `}
          <ThemeToggle></ThemeToggle>
          <AnimToggle></AnimToggle>
           <HamburgerToggle></HamburgerToggle>
+          <Settings></Settings>
          <AnimManager insideBoot></AnimManager>
       </div>
     </div>

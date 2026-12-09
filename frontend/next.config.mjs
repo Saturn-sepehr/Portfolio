@@ -2,20 +2,27 @@
 const isGithubPages = process.env.GITHUB_PAGES === "true";
 const repoName = process.env.GITHUB_REPOSITORY?.split("/")[1] ?? "Portfolio";
 
+const basePath = isGithubPages ? `/${repoName}` : "";
+
 const nextConfig = {
   reactCompiler: true,
 
+
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
+
   ...(isGithubPages
     ? {
-        // GitHub Pages only serves static files, so build a static export.
+
         output: "export",
-        // Project sites are served from https://<user>.github.io/<repo>/
-        basePath: `/${repoName}`,
+
+        basePath,
         trailingSlash: true,
         images: { unoptimized: true },
       }
     : {
-        // Not supported with `output: "export"`.
+
         cacheComponents: true,
         partialPrefetching: true,
       }),
