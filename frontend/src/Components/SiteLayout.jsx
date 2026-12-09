@@ -12,7 +12,7 @@ import Boot from "@/Components/Boot";
 export default function SiteLayout({ children , HasBoot = false}) {
   return (
     <>
-      <div className="flex h-screen p-5 md:p-10  gap-5 ">
+      <div className="flex h-dvh p-5 md:p-10  gap-5 ">
         <NavBar></NavBar>
         <main className="min-w-0 min-h-0 flex-1">
           <Display>

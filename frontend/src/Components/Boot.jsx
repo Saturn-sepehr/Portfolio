@@ -21,7 +21,7 @@ export default function Boot({ children }) {
   return (
     <div className="boot-up boot-time-2">
       <div className="min-h-full h-full w-full bg-linear-to-b from-stone-500 to-stone-600  dark:from-stone-600 dark:to-stone-700 flex flex-col">
-        <div className="flex h-screen p-5 md:p-10  gap-5 ">
+        <div className="flex h-dvh p-5 md:p-10  gap-5 ">
         <NavBar></NavBar>
         <main className="min-w-0 min-h-0 flex-1">
           <Display>

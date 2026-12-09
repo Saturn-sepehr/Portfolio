@@ -24,7 +24,10 @@ export default function Settings() {
     [&::-webkit-slider-thumb]:appearance-none
     [&::-webkit-slider-thumb]:h-6
     [&::-webkit-slider-thumb]:w-3
-    [&::-webkit-slider-thumb]:bg-stone-400
+    [&::-webkit-slider-thumb]:bg-stone-500
+    dark:[&::-webkit-slider-thumb]:bg-stone-700
+    [&::-webkit-slider-thumb]:shadow-[0px_0px_2px_1px]
+    [&::-webkit-slider-thumb]:shadow-stone-900
     [&::-webkit-slider-thumb]:border-0
  
 
