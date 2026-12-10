@@ -17,7 +17,7 @@ export default function Settings() {
     },[])
   return (
     <div className='fixed right-2 bottom-12 md:right-4 md:bottom-14 z-50'>
-      <Volume2 className='fixed bottom-[250] md:bottom-[260] md:right-2 right-[0.4] md:scale-100 scale-[0.5] text-neutral-200 red:text-red-200 amber:text-amber-200 emerald:text-emerald-200 cyan:text-cyan-200 purple:text-purple-300'></Volume2>
+      <Volume2 className='fixed bottom-[250] md:bottom-[260] md:right-2 right-[0.4] md:scale-100 scale-[0.5] text-neutral-200 red:text-red-200 amber:text-amber-200 emerald:text-emerald-200 cyan:text-cyan-200 purple:text-purple-300 fuchsia:text-fuchsia-300'></Volume2>
         <input ref={volumeRef} className='appearance-none w-2 h-48 md:h-48 cursor-pointer
     [writing-mode:vertical-lr] [direction:rtl]
     bg-stone-900

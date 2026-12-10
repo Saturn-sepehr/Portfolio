@@ -8,6 +8,7 @@
 @custom-variant emerald (&:where([data-theme=emerald], [data-theme=emerald] *));
 @custom-variant cyan (&:where([data-theme=cyan], [data-theme=cyan] *));
 @custom-variant purple (&:where([data-theme=purple], [data-theme=purple] *));
+@custom-variant fuchsia (&:where([data-theme=fuchsia], [data-theme=fuchsia] *));
 
 .crt-overlay {
   background:
