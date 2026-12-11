@@ -6,17 +6,15 @@ import { playSound } from '@/lib/sound'
 
 
 export default function AnimToggle() {
-  const [animState , setAnimState] = useState()
+  const [animState , setAnimState] = useState(true)
   useEffect(() => {
-    const enabled = localStorage.getItem("gclass-animations-enabled")
-    setAnimState(enabled)
-  })
+    setAnimState(localStorage.getItem("gclass-animations-enabled") !== "false")
+  }, [])
 
-  const enabled = animState === "true"
+  const enabled = animState
 
   function ToggleAnimations(){
       toggleAnimations()
-      setAnimState(localStorage.getItem("gclass-animations-enabled"))
       playSound("/button.mp3")
   }
 

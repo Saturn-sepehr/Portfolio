@@ -6,9 +6,10 @@ import { playSound } from '@/lib/sound'
 
 function changeThemeMode(){
     const currentTheme = localStorage.getItem("theme")
+    const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches
     const page = document.querySelector("html")
     if(!currentTheme){
-        localStorage.setItem("theme" , "light")
+        localStorage.setItem("theme" , systemDark? "dark" : "light")
         page.setAttribute("data-mode" , "light")
     }
 
