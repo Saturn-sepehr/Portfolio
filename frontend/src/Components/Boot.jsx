@@ -1,4 +1,4 @@
-
+"use client"
 import ThemeToggle from "@/Components/ThemeToggle";
 
 import AnimManager from "@/Components/AnimManager";
@@ -9,6 +9,8 @@ import Display from "@/Components/Display";
 import HamburgerToggle from "@/Components/HamburgerToggle";
 import packageJson from "../../package.json";
 import Settings from "./Settings";
+import { useEffect } from "react";
+import { playSound } from "@/lib/sound";
 
 const version = packageJson.version;
 
@@ -18,6 +20,7 @@ export const metadata = {
 };
 
 export default function Boot({ children }) {
+
   return (
     <div className="boot-up boot-time-2">
       <div className="min-h-full h-full w-full bg-linear-to-b from-stone-500 to-stone-600  dark:from-stone-600 dark:to-stone-700 flex flex-col">

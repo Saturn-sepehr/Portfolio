@@ -13,7 +13,7 @@ export default function NotFound() {
       <>
         <Text>~/home/{name}{pathname} x</Text>
         <Note>Congratulations! It appears that you managed to find a page that does not exist!</Note>
-        <TextBtn className="w-max grow-0 shrink-0" fn={() => nav.back()}>[ return ]</TextBtn>
+        <TextBtn className="w-max grow-0 shrink-0" fn={() => nav.back()} sound="/terminalerror">[ return ]</TextBtn>
       </>
     </SiteLayout>
   )
